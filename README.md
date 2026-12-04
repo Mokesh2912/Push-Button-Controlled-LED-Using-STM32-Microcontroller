@@ -1,5 +1,6 @@
 NAME : MOKESH E 
 REG NO : 212225060166
+
 Push Button Controlled LED Using STM32 Microcontroller
 Aim
 To interface a push button and an LED with an STM32 microcontroller and control the LED based on the status of the push button.
@@ -56,4 +57,4 @@ Circuit Connections
 
 
     Result
-Thus, a push button was successfully interfaced with the STM32 microcontroller, and the LED was controlled based on the status of the push butto
+Thus, a push button was successfully interfaced with the STM32 microcontroller, and the LED was controlled based on the status of the push button
